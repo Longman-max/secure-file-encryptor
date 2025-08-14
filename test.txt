@@ -1,0 +1,5 @@
+The quick brown fox jumps over the lazy dog.
+AES-256-GCM is a strong encryption mode providing both confidentiality and integrity.
+This is a test file for the secure-file-encryptor project.
+Random number: 7491836405
+End of file.
